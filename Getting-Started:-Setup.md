@@ -42,3 +42,5 @@ Once everything is working, use this command to rebuild your `node_modules` dire
 ```bash
  npm install --save-dev @angular-devkit/build-angular --legacy-peer-deps
 ```
+
+Update Angular if needed: https://update.angular.io/
