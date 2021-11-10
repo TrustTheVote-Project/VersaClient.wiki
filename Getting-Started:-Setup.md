@@ -39,6 +39,6 @@ If you're using bash, you can [install nvm-sh/nvm: Node Version Manager](https:/
 
 Once everything is working, use this command to rebuild your `node_modules` directory:
 
-`1`bash
+```bash
  npm install --save-dev @angular-devkit/build-angular --legacy-peer-deps
 ```
